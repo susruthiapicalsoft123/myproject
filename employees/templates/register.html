@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Registration Form</h2>
+
+
+    <form action="/register" method="POST">
+    <label>Full name: </label>
+    <input name="fullname" type="text" placeholder="Enter your full name" required>
+    <br><br>
+
+
+    <label>username: </label>
+    <input name="username" type="text" placeholder="Enter your username" pattern="[A-Za-z0-9]{4,14}" required>
+    <br><br>
+
+
+    <label>Email: </label>
+    <input name="email" type="email" placeholder="Enter your Email" required>
+    <br><br>
+
+
+    <label>Password: </label>
+    <input name="password" type="password" placeholder="Enter your password" 
+    pattern="[A_Za-z0-9@#$]{7,}" title="Start aletter and enter at least 8 characters"
+    required>
+    <br><br>
+
+
+    <button type="submit">register</button>
+    <button><a href="index.html">Login</a></button>
+
+
+    </form>
+    
+</body>
+</body>
+</html
